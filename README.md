@@ -267,3 +267,13 @@ Em produção ficam nas configurações do aplicativo no Azure e nos Secrets do 
 ### Custos
 
 [CONFIRMAR: estimativa do cenário atual e de 10x usuários, com capturas da calculadora do Azure e preço do Railway.]
+
+## Autores
+
+Projeto desenvolvido em grupo no curso de Análise e Desenvolvimento de Sistemas (Senac Pernambuco). A versão final foi hospedada e publicada a partir da máquina do Heitor, por isso os commits aparecem no nome dele.
+
+**Heitor Galdino da Silva**: desenvolvimento do projeto e publicação da versão final.
+
+**Lucas Felipe Vaz de Lima Leite**: responsável pelo banco de dados e por várias mudanças e implementações no front-end e no back-end.
+
+Repositório original: https://github.com/HeitorGaldinodaSilva/safra-iot
